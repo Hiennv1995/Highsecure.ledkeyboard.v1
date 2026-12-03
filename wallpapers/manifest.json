@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 10,
  "updated_at": "2026-12-03",
  "categories": [
   {
@@ -132,8 +132,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Capybara Carol",
-   "keyboard_id": null,
-   "hot": true
+   "keyboard_id": 649,
+   "hot": true,
+   "keyboard_category_id": 14
   },
   {
    "id": "wp_christmas_tartan",
@@ -143,8 +144,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Christmas Tartan",
-   "keyboard_id": null,
-   "hot": true
+   "keyboard_id": 650,
+   "hot": true,
+   "keyboard_category_id": 14
   },
   {
    "id": "wp_evergreen_noel",
@@ -154,8 +156,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Evergreen Noel",
-   "keyboard_id": null,
-   "hot": true
+   "keyboard_id": 651,
+   "hot": true,
+   "keyboard_category_id": 14
   },
   {
    "id": "wp_gingerbread_glow",
@@ -165,8 +168,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Gingerbread Glow",
-   "keyboard_id": null,
-   "hot": true
+   "keyboard_id": 652,
+   "hot": true,
+   "keyboard_category_id": 14
   },
   {
    "id": "wp_nordic_knit",
@@ -176,8 +180,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Nordic Knit",
-   "keyboard_id": null,
-   "hot": true
+   "keyboard_id": 653,
+   "hot": true,
+   "keyboard_category_id": 14
   },
   {
    "id": "wp_pink_snow_castle",
@@ -187,8 +192,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Pink Snow Castle",
-   "keyboard_id": null,
-   "hot": true
+   "keyboard_id": 654,
+   "hot": true,
+   "keyboard_category_id": 14
   },
   {
    "id": "wp_arcade_spectrum",
@@ -198,8 +204,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Arcade Spectrum",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 626,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_aurora_pulse",
@@ -209,8 +216,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Aurora Pulse",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 627,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_brushed_titanium",
@@ -220,8 +228,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Brushed Titanium",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 628,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_cobalt_glacier",
@@ -231,8 +240,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Cobalt Glacier",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 629,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_copper_circuit",
@@ -242,8 +252,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Copper Circuit",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 630,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_crimson_ignition",
@@ -253,8 +264,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Crimson Ignition",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 631,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_ember_gothic",
@@ -264,8 +276,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Ember Gothic",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 632,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_frost_spectrum",
@@ -275,8 +288,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Frost Spectrum",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 633,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_glacier_grove",
@@ -286,8 +300,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Glacier Grove",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 634,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_golden_obsidian",
@@ -297,8 +312,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Golden Obsidian",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 635,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_graphite_current",
@@ -308,8 +324,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Graphite Current",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 636,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_graphite_mechanical",
@@ -319,8 +336,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Graphite Mechanical",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 637,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_graphite_tangerine",
@@ -330,8 +348,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Graphite Tangerine",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 638,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_ivory_onyx",
@@ -341,8 +360,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Ivory Onyx",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 639,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_maple_studio",
@@ -352,8 +372,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Maple Studio",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 640,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_neon_gunmetal",
@@ -363,8 +384,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Neon Gunmetal",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 641,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_neon_reactor",
@@ -374,8 +396,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Neon Reactor",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 642,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_peach_petal",
@@ -385,8 +408,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Peach Petal",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 643,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_pixel_spectrum",
@@ -396,8 +420,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Pixel Spectrum",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 644,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_prism_alloy",
@@ -407,8 +432,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Prism Alloy",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 645,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_prism_rgb",
@@ -418,8 +444,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Prism RGB",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 646,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_rose_graphite",
@@ -429,8 +456,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Rose Graphite",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 647,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_spectrum_carbon",
@@ -440,8 +468,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Spectrum Carbon",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 648,
+   "hot": false,
+   "keyboard_category_id": 16
   },
   {
    "id": "wp_blueberry_pup",
@@ -451,8 +480,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Blueberry Pup",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 601,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_cabbage_duck",
@@ -462,8 +492,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Cabbage Duck",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 602,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_caramel_paws",
@@ -473,8 +504,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Caramel Paws",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 603,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_comic_mischief",
@@ -484,8 +516,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Comic Mischief",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 604,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_cookie_bear",
@@ -495,8 +528,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Cookie Bear",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 605,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_felt_fairytale",
@@ -506,8 +540,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Felt Fairytale",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 606,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_froggy_rain",
@@ -517,8 +552,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Froggy Rain",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 607,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_lavender_bunny",
@@ -528,8 +564,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Lavender Bunny",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 608,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_macaron_patisserie",
@@ -539,8 +576,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Macaron Patisserie",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 609,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_pumpkin_kitty",
@@ -550,8 +588,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Pumpkin Kitty",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 610,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_rabbit_patisserie",
@@ -561,8 +600,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Rabbit Patisserie",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 611,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_rosy_cats",
@@ -572,8 +612,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Rosy Cats",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 612,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_sage_meadow_3d",
@@ -583,8 +624,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Sage Meadow 3D",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 613,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_snack_buddies",
@@ -594,8 +636,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Snack Buddies",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 614,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_toast_buddy",
@@ -605,8 +648,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Toast Buddy",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 615,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_velvet_ribbon",
@@ -616,8 +660,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Velvet Ribbon",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 616,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_watermelon_picnic",
@@ -627,8 +672,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Watermelon Picnic",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 617,
+   "hot": false,
+   "keyboard_category_id": 17
   },
   {
    "id": "wp_bear_bakery",
@@ -638,8 +684,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Bear Bakery",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 591,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_cozy_friends",
@@ -649,8 +696,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Cozy Friends",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 592,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_glossy_garden",
@@ -660,8 +708,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Glossy Garden",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 593,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_glossy_kitty",
@@ -671,8 +720,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Glossy Kitty",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 594,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_hello_kitty_monochrome",
@@ -682,8 +732,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Hello Kitty Monochrome",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 595,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_lucky_clover",
@@ -693,8 +744,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Lucky Clover",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 596,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_marshmallow_pastel",
@@ -704,8 +756,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Marshmallow Pastel",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 597,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_matcha_lucky",
@@ -715,8 +768,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Matcha Lucky",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 598,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_pastel_paws",
@@ -726,8 +780,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Pastel Paws",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 599,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_pastel_stitch",
@@ -737,8 +792,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Pastel Stitch",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 600,
+   "hot": false,
+   "keyboard_category_id": 8
   },
   {
    "id": "wp_cocoa_rose",
@@ -748,8 +804,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Cocoa Rose",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 618,
+   "hot": false,
+   "keyboard_category_id": 18
   },
   {
    "id": "wp_latte_grid",
@@ -759,8 +816,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Latte Grid",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 619,
+   "hot": false,
+   "keyboard_category_id": 18
   },
   {
    "id": "wp_mint_mallow",
@@ -770,8 +828,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Mint Mallow",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 620,
+   "hot": false,
+   "keyboard_category_id": 18
   },
   {
    "id": "wp_neon_circuit",
@@ -781,8 +840,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Neon Circuit",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 621,
+   "hot": false,
+   "keyboard_category_id": 18
   },
   {
    "id": "wp_pastel_candy",
@@ -792,8 +852,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Pastel Candy",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 622,
+   "hot": false,
+   "keyboard_category_id": 18
   },
   {
    "id": "wp_slate_linen",
@@ -803,8 +864,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Slate Linen",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 623,
+   "hot": false,
+   "keyboard_category_id": 18
   },
   {
    "id": "wp_strawberry_glow",
@@ -814,8 +876,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Strawberry Glow",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 624,
+   "hot": false,
+   "keyboard_category_id": 18
   },
   {
    "id": "wp_vintage_amber",
@@ -825,8 +888,9 @@
    "width": 1080,
    "height": 2400,
    "keyboard_name": "Vintage Amber",
-   "keyboard_id": null,
-   "hot": false
+   "keyboard_id": 625,
+   "hot": false,
+   "keyboard_category_id": 18
   },
   {
    "id": "wp_k567",
@@ -837,7 +901,8 @@
    "height": 2400,
    "keyboard_name": "Violet Neon Galaxy",
    "keyboard_id": 567,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k565",
@@ -848,7 +913,8 @@
    "height": 2400,
    "keyboard_name": "Scarlet Blossom Princess",
    "keyboard_id": 565,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k564",
@@ -859,7 +925,8 @@
    "height": 2400,
    "keyboard_name": "Midnight Thunder Wolf",
    "keyboard_id": 564,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k562",
@@ -870,7 +937,8 @@
    "height": 2400,
    "keyboard_name": "Golden Tiger Girl",
    "keyboard_id": 562,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k561",
@@ -881,7 +949,8 @@
    "height": 2400,
    "keyboard_name": "Frost Moon Princess",
    "keyboard_id": 561,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k559",
@@ -892,7 +961,8 @@
    "height": 2400,
    "keyboard_name": "Emerald Cyber Ninja",
    "keyboard_id": 559,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k556",
@@ -903,7 +973,8 @@
    "height": 2400,
    "keyboard_name": "Azure Ice Princess",
    "keyboard_id": 556,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k555",
@@ -914,7 +985,8 @@
    "height": 2400,
    "keyboard_name": "Sunflower Glow",
    "keyboard_id": 555,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k547",
@@ -925,7 +997,8 @@
    "height": 2400,
    "keyboard_name": "Moonlight Ocean",
    "keyboard_id": 547,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k544",
@@ -936,7 +1009,8 @@
    "height": 2400,
    "keyboard_name": "Garden Fairy",
    "keyboard_id": 544,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k566",
@@ -947,7 +1021,8 @@
    "height": 2400,
    "keyboard_name": "Shadow Inferno Warrior",
    "keyboard_id": 566,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k563",
@@ -958,7 +1033,8 @@
    "height": 2400,
    "keyboard_name": "Kawaii Candy Pop",
    "keyboard_id": 563,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k560",
@@ -969,7 +1045,8 @@
    "height": 2400,
    "keyboard_name": "Emerald Phantom Assassin",
    "keyboard_id": 560,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k558",
@@ -980,7 +1057,8 @@
    "height": 2400,
    "keyboard_name": "Cyber Blaze Samurai",
    "keyboard_id": 558,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k557",
@@ -991,7 +1069,8 @@
    "height": 2400,
    "keyboard_name": "Azure Neon Ninja",
    "keyboard_id": 557,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k554",
@@ -1002,7 +1081,8 @@
    "height": 2400,
    "keyboard_name": "Shadow Warrior",
    "keyboard_id": 554,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k553",
@@ -1013,7 +1093,8 @@
    "height": 2400,
    "keyboard_name": "Sakura Dream",
    "keyboard_id": 553,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k552",
@@ -1024,7 +1105,8 @@
    "height": 2400,
    "keyboard_name": "Red Thunder",
    "keyboard_id": 552,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k551",
@@ -1035,7 +1117,8 @@
    "height": 2400,
    "keyboard_name": "Purple Magic",
    "keyboard_id": 551,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k549",
@@ -1046,7 +1129,8 @@
    "height": 2400,
    "keyboard_name": "Neon Fantasy",
    "keyboard_id": 549,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 4
   },
   {
    "id": "wp_k407",
@@ -1057,7 +1141,8 @@
    "height": 2400,
    "keyboard_name": "Clover",
    "keyboard_id": 407,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k400",
@@ -1068,7 +1153,8 @@
    "height": 2400,
    "keyboard_name": "Tiger",
    "keyboard_id": 400,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k377",
@@ -1079,7 +1165,8 @@
    "height": 2400,
    "keyboard_name": "Galaxy planet",
    "keyboard_id": 377,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k139",
@@ -1090,7 +1177,8 @@
    "height": 2400,
    "keyboard_name": "Astronaut",
    "keyboard_id": 139,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k147",
@@ -1101,7 +1189,8 @@
    "height": 2400,
    "keyboard_name": "Dice",
    "keyboard_id": 147,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k159",
@@ -1112,7 +1201,8 @@
    "height": 2400,
    "keyboard_name": "Mushroom",
    "keyboard_id": 159,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k150",
@@ -1123,7 +1213,8 @@
    "height": 2400,
    "keyboard_name": "Galaxy",
    "keyboard_id": 150,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k148",
@@ -1134,7 +1225,8 @@
    "height": 2400,
    "keyboard_name": "Eyes",
    "keyboard_id": 148,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k401",
@@ -1145,7 +1237,8 @@
    "height": 2400,
    "keyboard_name": "Train to night",
    "keyboard_id": 401,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k156",
@@ -1156,7 +1249,8 @@
    "height": 2400,
    "keyboard_name": "Lotus glow",
    "keyboard_id": 156,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k404",
@@ -1167,7 +1261,8 @@
    "height": 2400,
    "keyboard_name": "Wolf II",
    "keyboard_id": 404,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k402",
@@ -1178,7 +1273,8 @@
    "height": 2400,
    "keyboard_name": "Warrior",
    "keyboard_id": 402,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k398",
@@ -1189,7 +1285,8 @@
    "height": 2400,
    "keyboard_name": "Space vortex II",
    "keyboard_id": 398,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k397",
@@ -1200,7 +1297,8 @@
    "height": 2400,
    "keyboard_name": "Smoke devil",
    "keyboard_id": 397,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k396",
@@ -1211,7 +1309,8 @@
    "height": 2400,
    "keyboard_name": "Shell glow",
    "keyboard_id": 396,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k395",
@@ -1222,7 +1321,8 @@
    "height": 2400,
    "keyboard_name": "Shadowblade",
    "keyboard_id": 395,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k394",
@@ -1233,7 +1333,8 @@
    "height": 2400,
    "keyboard_name": "Prevention",
    "keyboard_id": 394,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k393",
@@ -1244,7 +1345,8 @@
    "height": 2400,
    "keyboard_name": "Pirate Skullcap",
    "keyboard_id": 393,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k392",
@@ -1255,7 +1357,8 @@
    "height": 2400,
    "keyboard_name": "Panther car",
    "keyboard_id": 392,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k391",
@@ -1266,7 +1369,8 @@
    "height": 2400,
    "keyboard_name": "Owl green",
    "keyboard_id": 391,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 2
   },
   {
    "id": "wp_k585",
@@ -1277,7 +1381,8 @@
    "height": 2400,
    "keyboard_name": "Green Oasis",
    "keyboard_id": 585,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k590",
@@ -1288,7 +1393,8 @@
    "height": 2400,
    "keyboard_name": "Tiger Pulse",
    "keyboard_id": 590,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k43",
@@ -1299,7 +1405,8 @@
    "height": 2400,
    "keyboard_name": "Clockman",
    "keyboard_id": 43,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k581",
@@ -1310,7 +1417,8 @@
    "height": 2400,
    "keyboard_name": "Cosmic Cutie",
    "keyboard_id": 581,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k583",
@@ -1321,7 +1429,8 @@
    "height": 2400,
    "keyboard_name": "Fox Dream",
    "keyboard_id": 583,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k584",
@@ -1332,7 +1441,8 @@
    "height": 2400,
    "keyboard_name": "Galaxy Wolf",
    "keyboard_id": 584,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k586",
@@ -1343,7 +1453,8 @@
    "height": 2400,
    "keyboard_name": "Mystic Garden",
    "keyboard_id": 586,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k588",
@@ -1354,7 +1465,8 @@
    "height": 2400,
    "keyboard_name": "Space Glow",
    "keyboard_id": 588,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k589",
@@ -1365,7 +1477,8 @@
    "height": 2400,
    "keyboard_name": "Stardust Girl",
    "keyboard_id": 589,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k23",
@@ -1376,7 +1489,8 @@
    "height": 2400,
    "keyboard_name": "Cat Smile",
    "keyboard_id": 23,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k587",
@@ -1387,7 +1501,8 @@
    "height": 2400,
    "keyboard_name": "Nightmare Grin",
    "keyboard_id": 587,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k582",
@@ -1398,7 +1513,8 @@
    "height": 2400,
    "keyboard_name": "Cyber Bunny",
    "keyboard_id": 582,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k369",
@@ -1409,7 +1525,8 @@
    "height": 2400,
    "keyboard_name": "Wolf man",
    "keyboard_id": 369,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k366",
@@ -1420,7 +1537,8 @@
    "height": 2400,
    "keyboard_name": "Mercenary",
    "keyboard_id": 366,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k363",
@@ -1431,7 +1549,8 @@
    "height": 2400,
    "keyboard_name": "Inferno Sorcerer",
    "keyboard_id": 363,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k362",
@@ -1442,7 +1561,8 @@
    "height": 2400,
    "keyboard_name": "Infernal Hunter",
    "keyboard_id": 362,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k361",
@@ -1453,7 +1573,8 @@
    "height": 2400,
    "keyboard_name": "Hooded Hacker",
    "keyboard_id": 361,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k360",
@@ -1464,7 +1585,8 @@
    "height": 2400,
    "keyboard_name": "Hell’s Gaze",
    "keyboard_id": 360,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k359",
@@ -1475,7 +1597,8 @@
    "height": 2400,
    "keyboard_name": "Hell Hunter Panda",
    "keyboard_id": 359,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k358",
@@ -1486,7 +1609,8 @@
    "height": 2400,
    "keyboard_name": "Grim Reaper",
    "keyboard_id": 358,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 3
   },
   {
    "id": "wp_k497",
@@ -1497,7 +1621,8 @@
    "height": 2400,
    "keyboard_name": "Spark Heart",
    "keyboard_id": 497,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k503",
@@ -1508,7 +1633,8 @@
    "height": 2400,
    "keyboard_name": "Winged Heart",
    "keyboard_id": 503,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k498",
@@ -1519,7 +1645,8 @@
    "height": 2400,
    "keyboard_name": "Sweet Date",
    "keyboard_id": 498,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k487",
@@ -1530,7 +1657,8 @@
    "height": 2400,
    "keyboard_name": "Neon Heart",
    "keyboard_id": 487,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k485",
@@ -1541,7 +1669,8 @@
    "height": 2400,
    "keyboard_name": "Mystic Rose",
    "keyboard_id": 485,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k477",
@@ -1552,7 +1681,8 @@
    "height": 2400,
    "keyboard_name": "Galaxy Rose",
    "keyboard_id": 477,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k489",
@@ -1563,7 +1693,8 @@
    "height": 2400,
    "keyboard_name": "Our Space",
    "keyboard_id": 489,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k473",
@@ -1574,7 +1705,8 @@
    "height": 2400,
    "keyboard_name": "Dream Kiss",
    "keyboard_id": 473,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k474",
@@ -1585,7 +1717,8 @@
    "height": 2400,
    "keyboard_name": "First Love",
    "keyboard_id": 474,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k463",
@@ -1596,7 +1729,8 @@
    "height": 2400,
    "keyboard_name": "Blue Horizon",
    "keyboard_id": 463,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k502",
@@ -1607,7 +1741,8 @@
    "height": 2400,
    "keyboard_name": "Warm Glance",
    "keyboard_id": 502,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k501",
@@ -1618,7 +1753,8 @@
    "height": 2400,
    "keyboard_name": "Together",
    "keyboard_id": 501,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k500",
@@ -1629,7 +1765,8 @@
    "height": 2400,
    "keyboard_name": "Sweet Promise",
    "keyboard_id": 500,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k499",
@@ -1640,7 +1777,8 @@
    "height": 2400,
    "keyboard_name": "Sweet Hearts",
    "keyboard_id": 499,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k496",
@@ -1651,7 +1789,8 @@
    "height": 2400,
    "keyboard_name": "Soulmate",
    "keyboard_id": 496,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k495",
@@ -1662,7 +1801,8 @@
    "height": 2400,
    "keyboard_name": "Soul Light",
    "keyboard_id": 495,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k494",
@@ -1673,7 +1813,8 @@
    "height": 2400,
    "keyboard_name": "Soft Smile",
    "keyboard_id": 494,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k493",
@@ -1684,7 +1825,8 @@
    "height": 2400,
    "keyboard_name": "Soft Kiss",
    "keyboard_id": 493,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k492",
@@ -1695,7 +1837,8 @@
    "height": 2400,
    "keyboard_name": "Sky Love",
    "keyboard_id": 492,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k491",
@@ -1706,7 +1849,8 @@
    "height": 2400,
    "keyboard_name": "Rain Kiss",
    "keyboard_id": 491,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 15
   },
   {
    "id": "wp_k311",
@@ -1717,7 +1861,8 @@
    "height": 2400,
    "keyboard_name": "Dotted",
    "keyboard_id": 311,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k324",
@@ -1728,7 +1873,8 @@
    "height": 2400,
    "keyboard_name": "Rose love",
    "keyboard_id": 324,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k323",
@@ -1739,7 +1885,8 @@
    "height": 2400,
    "keyboard_name": "Red and black",
    "keyboard_id": 323,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k320",
@@ -1750,7 +1897,8 @@
    "height": 2400,
    "keyboard_name": "Love bat devil",
    "keyboard_id": 320,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k314",
@@ -1761,7 +1909,8 @@
    "height": 2400,
    "keyboard_name": "Galaxy couple",
    "keyboard_id": 314,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k313",
@@ -1772,7 +1921,8 @@
    "height": 2400,
    "keyboard_name": "Fire couple",
    "keyboard_id": 313,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k310",
@@ -1783,7 +1933,8 @@
    "height": 2400,
    "keyboard_name": "Devil's angel",
    "keyboard_id": 310,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k308",
@@ -1794,7 +1945,8 @@
    "height": 2400,
    "keyboard_name": "Devil fire II",
    "keyboard_id": 308,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k305",
@@ -1805,7 +1957,8 @@
    "height": 2400,
    "keyboard_name": "Cold couple",
    "keyboard_id": 305,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k309",
@@ -1816,7 +1969,8 @@
    "height": 2400,
    "keyboard_name": "Devil love",
    "keyboard_id": 309,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k319",
@@ -1827,7 +1981,8 @@
    "height": 2400,
    "keyboard_name": "Lightning eyes",
    "keyboard_id": 319,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k317",
@@ -1838,7 +1993,8 @@
    "height": 2400,
    "keyboard_name": "Ice glow",
    "keyboard_id": 317,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k304",
@@ -1849,7 +2005,8 @@
    "height": 2400,
    "keyboard_name": "Astronaut rabbit",
    "keyboard_id": 304,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k303",
@@ -1860,7 +2017,8 @@
    "height": 2400,
    "keyboard_name": "Astronaut",
    "keyboard_id": 303,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 12
   },
   {
    "id": "wp_k279",
@@ -1871,7 +2029,8 @@
    "height": 2400,
    "keyboard_name": "Violet girl",
    "keyboard_id": 279,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k278",
@@ -1882,7 +2041,8 @@
    "height": 2400,
    "keyboard_name": "Tech girl",
    "keyboard_id": 278,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k277",
@@ -1893,7 +2053,8 @@
    "height": 2400,
    "keyboard_name": "Space girl",
    "keyboard_id": 277,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k276",
@@ -1904,7 +2065,8 @@
    "height": 2400,
    "keyboard_name": "Halloween girl",
    "keyboard_id": 276,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k275",
@@ -1915,7 +2077,8 @@
    "height": 2400,
    "keyboard_name": "Girl forest",
    "keyboard_id": 275,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k209",
@@ -1926,7 +2089,8 @@
    "height": 2400,
    "keyboard_name": "Space girl",
    "keyboard_id": 209,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k202",
@@ -1937,7 +2101,8 @@
    "height": 2400,
    "keyboard_name": "Ocean girl",
    "keyboard_id": 202,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k201",
@@ -1948,7 +2113,8 @@
    "height": 2400,
    "keyboard_name": "Nature girl",
    "keyboard_id": 201,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k197",
@@ -1959,7 +2125,8 @@
    "height": 2400,
    "keyboard_name": "Cool girl",
    "keyboard_id": 197,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k191",
@@ -1970,7 +2137,8 @@
    "height": 2400,
    "keyboard_name": "Angel girl",
    "keyboard_id": 191,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k211",
@@ -1981,7 +2149,8 @@
    "height": 2400,
    "keyboard_name": "Violet girl",
    "keyboard_id": 211,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k196",
@@ -1992,7 +2161,8 @@
    "height": 2400,
    "keyboard_name": "Chibi girl",
    "keyboard_id": 196,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k195",
@@ -2003,7 +2173,8 @@
    "height": 2400,
    "keyboard_name": "Cake bunny",
    "keyboard_id": 195,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k192",
@@ -2014,7 +2185,8 @@
    "height": 2400,
    "keyboard_name": "Backpink",
    "keyboard_id": 192,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 9
   },
   {
    "id": "wp_k169",
@@ -2025,7 +2197,8 @@
    "height": 2400,
    "keyboard_name": "Bee rose",
    "keyboard_id": 169,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k111",
@@ -2036,7 +2209,8 @@
    "height": 2400,
    "keyboard_name": "Sloth",
    "keyboard_id": 111,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k109",
@@ -2047,7 +2221,8 @@
    "height": 2400,
    "keyboard_name": "Sheep",
    "keyboard_id": 109,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k108",
@@ -2058,7 +2233,8 @@
    "height": 2400,
    "keyboard_name": "Rabbit love",
    "keyboard_id": 108,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k107",
@@ -2069,7 +2245,8 @@
    "height": 2400,
    "keyboard_name": "Rabbit Cute",
    "keyboard_id": 107,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k106",
@@ -2080,7 +2257,8 @@
    "height": 2400,
    "keyboard_name": "Penguin snow",
    "keyboard_id": 106,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k102",
@@ -2091,7 +2269,8 @@
    "height": 2400,
    "keyboard_name": "Duck cute",
    "keyboard_id": 102,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k99",
@@ -2102,7 +2281,8 @@
    "height": 2400,
    "keyboard_name": "Couple Cat",
    "keyboard_id": 99,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k97",
@@ -2113,7 +2293,8 @@
    "height": 2400,
    "keyboard_name": "Cat Violet",
    "keyboard_id": 97,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k96",
@@ -2124,7 +2305,8 @@
    "height": 2400,
    "keyboard_name": "Cat Pink",
    "keyboard_id": 96,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k105",
@@ -2135,7 +2317,8 @@
    "height": 2400,
    "keyboard_name": "Lucky Rabbit",
    "keyboard_id": 105,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k101",
@@ -2146,7 +2329,8 @@
    "height": 2400,
    "keyboard_name": "Duck",
    "keyboard_id": 101,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 6
   },
   {
    "id": "wp_k289",
@@ -2157,7 +2341,8 @@
    "height": 2400,
    "keyboard_name": "Halloween",
    "keyboard_id": 289,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k233",
@@ -2168,7 +2353,8 @@
    "height": 2400,
    "keyboard_name": "Astronaut",
    "keyboard_id": 233,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k243",
@@ -2179,7 +2365,8 @@
    "height": 2400,
    "keyboard_name": "Moon",
    "keyboard_id": 243,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k234",
@@ -2190,7 +2377,8 @@
    "height": 2400,
    "keyboard_name": "Butterfly neon",
    "keyboard_id": 234,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k295",
@@ -2201,7 +2389,8 @@
    "height": 2400,
    "keyboard_name": "Time Vortex",
    "keyboard_id": 295,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k292",
@@ -2212,7 +2401,8 @@
    "height": 2400,
    "keyboard_name": "Ninja cat",
    "keyboard_id": 292,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k285",
@@ -2223,7 +2413,8 @@
    "height": 2400,
    "keyboard_name": "Fox spirit",
    "keyboard_id": 285,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k249",
@@ -2234,7 +2425,8 @@
    "height": 2400,
    "keyboard_name": "Wolf girl",
    "keyboard_id": 249,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k245",
@@ -2245,7 +2437,8 @@
    "height": 2400,
    "keyboard_name": "Space",
    "keyboard_id": 245,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k241",
@@ -2256,7 +2449,8 @@
    "height": 2400,
    "keyboard_name": "Love neon glow",
    "keyboard_id": 241,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k293",
@@ -2267,7 +2461,8 @@
    "height": 2400,
    "keyboard_name": "PG boy",
    "keyboard_id": 293,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k291",
@@ -2278,7 +2473,8 @@
    "height": 2400,
    "keyboard_name": "Monarch",
    "keyboard_id": 291,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k287",
@@ -2289,7 +2485,8 @@
    "height": 2400,
    "keyboard_name": "Girl retro",
    "keyboard_id": 287,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k284",
@@ -2300,7 +2497,8 @@
    "height": 2400,
    "keyboard_name": "Fire girl",
    "keyboard_id": 284,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k282",
@@ -2311,7 +2509,8 @@
    "height": 2400,
    "keyboard_name": "Divil red",
    "keyboard_id": 282,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k281",
@@ -2322,7 +2521,8 @@
    "height": 2400,
    "keyboard_name": "Car fire",
    "keyboard_id": 281,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k280",
@@ -2333,7 +2533,8 @@
    "height": 2400,
    "keyboard_name": "Car cool",
    "keyboard_id": 280,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k239",
@@ -2344,7 +2545,8 @@
    "height": 2400,
    "keyboard_name": "Girlmagic",
    "keyboard_id": 239,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k238",
@@ -2355,7 +2557,8 @@
    "height": 2400,
    "keyboard_name": "Girl cute",
    "keyboard_id": 238,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k236",
@@ -2366,7 +2569,8 @@
    "height": 2400,
    "keyboard_name": "Cup cake",
    "keyboard_id": 236,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 7
   },
   {
    "id": "wp_k535",
@@ -2377,7 +2581,8 @@
    "height": 2400,
    "keyboard_name": "Victory Red Storm",
    "keyboard_id": 535,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k534",
@@ -2388,7 +2593,8 @@
    "height": 2400,
    "keyboard_name": "USA Soccer Thunder",
    "keyboard_id": 534,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k533",
@@ -2399,7 +2605,8 @@
    "height": 2400,
    "keyboard_name": "Spain Golden Match",
    "keyboard_id": 533,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k532",
@@ -2410,7 +2617,8 @@
    "height": 2400,
    "keyboard_name": "Red Football Storm",
    "keyboard_id": 532,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k530",
@@ -2421,7 +2629,8 @@
    "height": 2400,
    "keyboard_name": "Green Champion Fire",
    "keyboard_id": 530,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k529",
@@ -2432,7 +2641,8 @@
    "height": 2400,
    "keyboard_name": "Golden Football Storm",
    "keyboard_id": 529,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k528",
@@ -2443,7 +2653,8 @@
    "height": 2400,
    "keyboard_name": "France Goal Thunder",
    "keyboard_id": 528,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k527",
@@ -2454,7 +2665,8 @@
    "height": 2400,
    "keyboard_name": "Brazil Thunder Goal",
    "keyboard_id": 527,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k525",
@@ -2465,7 +2677,8 @@
    "height": 2400,
    "keyboard_name": "Blue Soccer Blast",
    "keyboard_id": 525,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k524",
@@ -2476,7 +2689,8 @@
    "height": 2400,
    "keyboard_name": "Blue Champion Goal",
    "keyboard_id": 524,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k531",
@@ -2487,7 +2701,8 @@
    "height": 2400,
    "keyboard_name": "Portugal Goal Fire",
    "keyboard_id": 531,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k526",
@@ -2498,7 +2713,8 @@
    "height": 2400,
    "keyboard_name": "Brazil Goal Energy",
    "keyboard_id": 526,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 13
   },
   {
    "id": "wp_k232",
@@ -2509,7 +2725,8 @@
    "height": 2400,
    "keyboard_name": "Yellow",
    "keyboard_id": 232,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k231",
@@ -2520,7 +2737,8 @@
    "height": 2400,
    "keyboard_name": "Turquoise",
    "keyboard_id": 231,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k230",
@@ -2531,7 +2749,8 @@
    "height": 2400,
    "keyboard_name": "Scarlet",
    "keyboard_id": 230,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k228",
@@ -2542,7 +2761,8 @@
    "height": 2400,
    "keyboard_name": "Red",
    "keyboard_id": 228,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k222",
@@ -2553,7 +2773,8 @@
    "height": 2400,
    "keyboard_name": "Jade",
    "keyboard_id": 222,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k221",
@@ -2564,7 +2785,8 @@
    "height": 2400,
    "keyboard_name": "Iridescent",
    "keyboard_id": 221,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k219",
@@ -2575,7 +2797,8 @@
    "height": 2400,
    "keyboard_name": "Green Orange",
    "keyboard_id": 219,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k214",
@@ -2586,7 +2809,8 @@
    "height": 2400,
    "keyboard_name": "Charcoal",
    "keyboard_id": 214,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k227",
@@ -2597,7 +2821,8 @@
    "height": 2400,
    "keyboard_name": "Pink violet",
    "keyboard_id": 227,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k216",
@@ -2608,7 +2833,8 @@
    "height": 2400,
    "keyboard_name": "Fluid Neon",
    "keyboard_id": 216,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k229",
@@ -2619,7 +2845,8 @@
    "height": 2400,
    "keyboard_name": "Red cherry",
    "keyboard_id": 229,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k226",
@@ -2630,7 +2857,8 @@
    "height": 2400,
    "keyboard_name": "Orange red",
    "keyboard_id": 226,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k225",
@@ -2641,7 +2869,8 @@
    "height": 2400,
    "keyboard_name": "Orange",
    "keyboard_id": 225,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k224",
@@ -2652,7 +2881,8 @@
    "height": 2400,
    "keyboard_name": "Ocean blue",
    "keyboard_id": 224,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k223",
@@ -2663,7 +2893,8 @@
    "height": 2400,
    "keyboard_name": "Lemon yellow",
    "keyboard_id": 223,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k220",
@@ -2674,7 +2905,8 @@
    "height": 2400,
    "keyboard_name": "Green white",
    "keyboard_id": 220,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k218",
@@ -2685,7 +2917,8 @@
    "height": 2400,
    "keyboard_name": "Green",
    "keyboard_id": 218,
-   "hot": true
+   "hot": true,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k217",
@@ -2696,7 +2929,8 @@
    "height": 2400,
    "keyboard_name": "Fresh orange",
    "keyboard_id": 217,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k215",
@@ -2707,7 +2941,8 @@
    "height": 2400,
    "keyboard_name": "Dreamy purple",
    "keyboard_id": 215,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 5
   },
   {
    "id": "wp_k213",
@@ -2718,7 +2953,8 @@
    "height": 2400,
    "keyboard_name": "Blue White",
    "keyboard_id": 213,
-   "hot": false
+   "hot": false,
+   "keyboard_category_id": 5
   }
  ]
 }
